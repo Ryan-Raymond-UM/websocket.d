@@ -1,0 +1,27 @@
+SSE: false
+SSE: false
+source/websocket/frame.d(37,20): Error: undefined identifier `buffer`
+        payload.length = buffer[1] & 0x7F;
+                         ^
+source/websocket/frame.d(41,31): Error: cannot cast expression `payload_length` of type `ubyte[]` to `uint`
+            payload.length = cast(uint)payload_length;
+                                       ^
+source/websocket/frame.d(45,32): Error: cannot cast expression `payload_length` of type `ubyte[]` to `ulong`
+            payload.length = cast(ulong)payload_length;
+                                        ^
+source/websocket/frame.d(50,18): Error: undefined identifier `buffer`
+        bool masked = (buffer[1] >> 7) & 1;
+                       ^
+source/websocket/frame.d(73,41): Error: cannot cast expression `bytes[2..4]` of type `ubyte[]` to `uint`
+            this.payload.length = cast(uint)bytes[2 .. 4];
+                                                 ^
+source/websocket/frame.d(75,41): Error: cannot cast expression `bytes[2..10]` of type `ubyte[]` to `uint`
+            this.payload.length = cast(uint)bytes[2 .. 10];
+                                                 ^
+source/websocket/frame.d(101,52): Error: no property `payload_length` for `this` of type `websocket.frame.Frame`
+        header[1] = cast(ubyte)((this.masked << 7) + this.payload_length);
+                                                         ^
+source/websocket/frame.d(9,1):        class `Frame` defined here
+class Frame
+^
+Error /usr/bin/dmd failed with exit code 1.

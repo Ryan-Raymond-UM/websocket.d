@@ -1,0 +1,12 @@
+{
+	"description": "Reference-quality WebSocket implementation",
+	"dependencies": {
+		"httparsed": "~>1.2.2"
+	},
+	"authors": [
+		"Ryan Raymond"
+	],
+	"copyright": "Copyright © 2026, Ryan Raymond",
+	"license": "GPL-3.0-only",
+	"name": "websocket"
+}
